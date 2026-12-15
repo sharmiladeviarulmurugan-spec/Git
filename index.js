@@ -1,4 +1,4 @@
-console.log("welcome to the index.js file!");
-for(var i=0;i<10;i++){
-    console.log(i);
+console.log("welcome to the git");
+for(var i=0;i<5;i++){
+    console.log("hello world");
 }
